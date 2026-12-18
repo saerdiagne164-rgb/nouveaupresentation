@@ -1,0 +1,753 @@
+
+/* =====================================
+   1. CONFIGURATION GÉNÉRALE
+===================================== */
+
+:root {
+    --primary: #0d6efd;
+    --dark: #071b35;
+    --secondary: #64748b;
+    --light: #f5f8fc;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #334155;
+    background-color: var(--white);
+    line-height: 1.7;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.navbar {
+    background-color: var(--dark);
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 1px;
+    color: var(--white) !important;
+}
+
+.navbar-brand i {
+    color: #0d6efd;
+}
+
+.nav-link {
+    color: #dbeafe !important;
+    font-weight: 500;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #60a5fa !important;
+}
+
+.navbar .btn {
+    border-radius: 7px;
+    padding: 10px 20px;
+}
+
+
+/* =====================================
+   3. SECTION ACCUEIL
+===================================== */
+
+.hero {
+    min-height: 650px;
+    padding: 160px 0 100px;
+    background:
+        radial-gradient(circle at 85% 30%,
+        rgba(13, 110, 253, 0.35), transparent 30%),
+        linear-gradient(120deg, #071b35, #103d75);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #bfdbfe;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 9px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero-label i {
+    color: #fbbf24;
+    margin-right: 7px;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: 55px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero-description {
+    color: #dbeafe;
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-buttons .btn {
+    border-radius: 8px;
+    padding: 13px 22px;
+    font-size: 15px;
+}
+
+.hero-infos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.hero-infos i {
+    color: #22c55e;
+    margin-right: 6px;
+}
+
+
+/* Illustration de l'accueil */
+
+.hero-icon {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    position: relative;
+}
+
+.hero-icon > i {
+    font-size: 140px;
+    color: white;
+}
+
+.floating-icon {
+    width: 65px;
+    height: 65px;
+    background: white;
+    color: var(--primary);
+    border-radius: 18px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.icon-one {
+    top: 5px;
+    left: 0;
+}
+
+.icon-two {
+    right: -15px;
+    top: 90px;
+}
+
+.icon-three {
+    bottom: 0;
+    left: 35px;
+}
+
+
+/* =====================================
+   4. TITRES DES SECTIONS
+===================================== */
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--dark);
+    font-size: 36px;
+    font-weight: 800;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--secondary);
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* =====================================
+   5. SECTION À PROPOS
+===================================== */
+
+.about-section {
+    background-color: white;
+}
+
+.about-image {
+    position: relative;
+    border-radius: 15px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.about-badge i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+.about-section h3 {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   6. AVANTAGES
+===================================== */
+
+.advantages-section {
+    background-color: var(--light);
+}
+
+.advantage-card {
+    height: 100%;
+    text-align: center;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(13, 110, 253, 0.12);
+}
+
+.advantage-card > i {
+    width: 70px;
+    height: 70px;
+    background: #e7f1ff;
+    color: var(--primary);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.advantage-card h4 {
+    color: var(--dark);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.advantage-card p {
+    color: var(--secondary);
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   7. FORMATIONS
+===================================== */
+
+.formations-section {
+    background: white;
+}
+
+.formation-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.formation-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.formation-image {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.formation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.formation-card:hover .formation-image img {
+    transform: scale(1.08);
+}
+
+.formation-tag {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: var(--primary);
+    color: white;
+    padding: 6px 13px;
+    font-size: 12px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.formation-card .card-body {
+    padding: 25px;
+}
+
+.formation-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background: #e7f1ff;
+    color: var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.formation-card h3 {
+    color: var(--dark);
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.formation-card .card-text {
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+.formation-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.formation-list li {
+    font-size: 14px;
+    margin-bottom: 9px;
+    color: #475569;
+}
+
+.formation-list i {
+    color: #16a34a;
+    margin-right: 8px;
+}
+
+.formation-card .card-footer {
+    background: white;
+    border: none;
+    padding: 0 25px 25px;
+}
+
+.formation-card .btn {
+    border-radius: 7px;
+    padding: 11px;
+}
+
+
+/* =====================================
+   8. FAQ / ACCORDION
+===================================== */
+
+.faq-section {
+    background: var(--light);
+}
+
+.accordion-item {
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 10px !important;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.accordion-button {
+    padding: 22px;
+    color: var(--dark);
+    font-weight: 700;
+    background: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #e7f1ff;
+    color: var(--primary);
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-body {
+    color: var(--secondary);
+    line-height: 1.8;
+    padding: 20px;
+}
+
+
+/* =====================================
+   9. CONTACT
+===================================== */
+
+.contact-section {
+    background: white;
+}
+
+.contact-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.07);
+}
+
+.form-label {
+    color: var(--dark);
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #dbe2ea;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.1);
+}
+
+.contact-card .btn {
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   10. FOOTER
+===================================== */
+
+.footer {
+    background: var(--dark);
+    color: #cbd5e1;
+    padding: 65px 0 20px;
+}
+
+.footer h3 {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.footer h3 i {
+    color: #60a5fa;
+}
+
+.footer h5 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #60a5fa;
+}
+
+.footer p i {
+    color: #60a5fa;
+    margin-right: 8px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #17385e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.footer hr {
+    border-color: #475569;
+    margin-top: 35px;
+}
+
+.footer-bottom {
+    font-size: 13px;
+    padding-top: 10px;
+}
+
+
+/* =====================================
+   11. RETOUR EN HAUT
+===================================== */
+
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-5px);
+}
+
+
+/* =====================================
+   12. RESPONSIVE / TÉLÉPHONES
+===================================== */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero {
+        padding: 140px 0 80px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-icon {
+        width: 240px;
+        height: 240px;
+    }
+
+    .hero-icon > i {
+        font-size: 110px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .hero {
+        text-align: center;
+        min-height: auto;
+        padding: 130px 0 70px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons,
+    .hero-infos {
+        justify-content: center;
+    }
+
+    .hero-icon {
+        margin-top: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-section h3 {
+        font-size: 25px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .contact-card {
+        padding: 25px 18px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-icon {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-icon > i {
+        font-size: 90px;
+    }
+
+}
